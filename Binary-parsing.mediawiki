@@ -1,0 +1,1 @@
+To decide lit of complex binary formats and protocols you can use ''binary parser generator''' described here. You can describe firmat using special BnF-luke language, and do syntax triggering technique ref syntrigger to do actions on parsed data. Algorithm used is special case of DCG ref DCG tuned for '''stream parsing''' with error recovery enabled.
