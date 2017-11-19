@@ -1,0 +1,1 @@
+flex has big disadvantage - it has no option to generate lex.yy.h file with types and functuons declatations, used on lexer. We need function prototype for yy_scan_string(), so this point 
