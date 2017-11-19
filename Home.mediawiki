@@ -2,4 +2,6 @@
 
 [[Binary parsing]]
 
+[[TUI: Text User Unterface]]
+
 [[RealTime control]]
