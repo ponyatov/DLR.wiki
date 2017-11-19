@@ -1,1 +1,13 @@
-flex has big disadvantage - it has no option to generate lex.yy.h file with types and functuons declatations, used on lexer. We need function prototype for yy_scan_string(), so this point 
+flex has big disadvantage - it has no option to generate lex.yy.h file with types and functuons declatations, used on lexer. We need function prototype for yy_scan_string(), so this point forces as to move main() into lexer file:
+
+<source>
+int main(int argc, char* argv[]) {
+    for (;;) {
+    char *cmdline = readline("> ");
+    if (*cmdline && cmdline[0]) {
+        yy_scan_string(cmdline);
+        yyparse();
+    }}
+    return 0;
+}
+</source>
