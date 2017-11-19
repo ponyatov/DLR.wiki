@@ -6,6 +6,8 @@ In next chapter we'll see how to add some '''very complex in fact theme''': [[us
 
 You can download full source code from separate github repo: [http://github.com/ponyatov/calc], and prebuild [http://github.com/ponyatov/calc/releases/latest] windows binary to first try.
 
+== [[skelex: lexical program skeleton]]
+
 == [[lex: lexer generator]]
 
 == [[yacc: parser generator]]
