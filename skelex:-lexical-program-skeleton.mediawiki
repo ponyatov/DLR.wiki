@@ -1,3 +1,5 @@
 First we see how to organize our tiny project. Now days you use huge IDE for software development, but I prefer mire light, portable and easy way: I use [[(g)vim text editor]] and Makefile\note and Eclipse for more complex cases 
 
-Vim has strange key binding, and can be some criptic for newbie, but is very light in resources and have useful '''syntac coloring''' customization described in detailes in [[vim syntax coloring]]
+Vim has strange key binding, and can be some criptic for newbie, but is very light in resources and have useful '''syntac coloring''' customization described in detailes in [[vim syntax coloring]].
+
+For project build you ''need to track file interdependency'' and do some ''actions only on changed files''. So we can describe out dependency/action rules in tiny Makefile, and run make tool by hotkey in editor every time we need to compile or run project. Consult [[Addendum: GNU Make]] for details, here we see only tiny Makefile snippet.
