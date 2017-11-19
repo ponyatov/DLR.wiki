@@ -4,3 +4,4 @@ In this section we'll see howw to implement [[simple calculator]] with infix syn
 
 In next chapter we'll see how to add some '''very complex in fact theme''': [[user defined functions]], and some control constructions and arrays.
 
+You can download full source code from separate github repo: [http://github.com/ponyatov/calc]
