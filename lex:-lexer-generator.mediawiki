@@ -3,10 +3,10 @@ flex has big disadvantage - it has no option to generate lex.yy.h file with type
 <source>
 int main(int argc, char* argv[]) {
     for (;;) {
-    char *cmdline = readline("> ");
-    if (*cmdline && cmdline[0]) {
-        yy_scan_string(cmdline);
-        yyparse();
+    char *cmdline = readline("> "); // get command line using line editor library
+    if (*cmdline && cmdline[0]) { // if entered string not null
+        yy_scan_string(cmdline); // set lexer input stream
+        yyparse(); // and run parser
     }}
     return 0;
 }
